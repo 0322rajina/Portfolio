@@ -1,0 +1,158 @@
+
+.projects {
+  padding: 100px 7%;
+  background: #faf9ff;
+}
+
+.projects-container {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.project-card {
+  background: white;
+  border: 1px solid #eee9ff;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px rgba(118, 85, 232, 0.1);
+}
+
+.project-visual {
+  height: 230px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  overflow: hidden;
+}
+
+.project-visual::before,
+.project-visual::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+}
+
+.project-visual::before {
+  width: 220px;
+  height: 220px;
+}
+
+.project-visual::after {
+  width: 300px;
+  height: 300px;
+}
+
+.codenest {
+  background: linear-gradient(135deg, #30205f, #7655e8);
+  color: white;
+}
+
+.tia {
+  background: linear-gradient(135deg, #153c63, #368ac2);
+  color: white;
+}
+
+.laundry {
+  background: linear-gradient(135deg, #14574e, #36a58a);
+  color: white;
+}
+
+.project-number {
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.project-visual-icon {
+  position: relative;
+  z-index: 1;
+  opacity: 0.95;
+}
+
+.project-visual-title {
+  position: relative;
+  z-index: 1;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.project-content {
+  padding: 25px;
+}
+
+.project-category {
+  color: #7655e8;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.project-content h3 {
+  color: #222;
+  font-size: 22px;
+  margin: 12px 0;
+}
+
+.project-content > p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.project-tags span {
+  padding: 7px 11px;
+  background: #f3f0ff;
+  color: #7655e8;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding-top: 17px;
+  border-top: 1px solid #eee;
+}
+
+.project-link-placeholder {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #999;
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .projects-container {
+    grid-template-columns: 1fr;
+  }
+
+  .projects {
+    padding: 70px 6%;
+  }
+}
